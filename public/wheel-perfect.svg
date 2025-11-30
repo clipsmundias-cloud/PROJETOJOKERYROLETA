@@ -1,0 +1,109 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradientes para os segmentos -->
+    <radialGradient id="goldGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="purpleGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#9333EA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6B21A8;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="redGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#DC2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#991B1B;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="greenGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="darkPurpleGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#7C3AED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5B21B6;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="orangeGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#F97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EA580C;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="tealGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#14B8A6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D9488;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="magentaGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#EC4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DB2777;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Filtro de brilho -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Fundo escuro -->
+  <rect width="800" height="800" fill="#1a0b2e"/>
+  
+  <!-- Círculo externo com borda dourada -->
+  <circle cx="400" cy="400" r="360" fill="none" stroke="#FFD700" stroke-width="8" filter="url(#glow)"/>
+  
+  <!-- Segmento 1: DOBRA O DEPÓSITO (Dourado - Topo) -->
+  <path d="M 400 400 L 400 50 A 350 350 0 0 1 647.49 152.51 Z" fill="url(#goldGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="400" y="180" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold" font-family="Arial, sans-serif">DOBRA O TEU</text>
+  <text x="400" y="210" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold" font-family="Arial, sans-serif">DEPÓSITO</text>
+  <text x="400" y="245" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Arial, sans-serif">+ 100 RODADAS</text>
+  <text x="400" y="270" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Arial, sans-serif">GRÁTIS</text>
+  
+  <!-- Segmento 2: IPHONE 17 PRO (Roxo) -->
+  <path d="M 400 400 L 647.49 152.51 A 350 350 0 0 1 747.49 400 Z" fill="url(#purpleGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="580" y="250" text-anchor="middle" fill="#fff" font-size="24" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(45 580 250)">📱 IPHONE</text>
+  <text x="580" y="280" text-anchor="middle" fill="#fff" font-size="24" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(45 580 280)">17 PRO</text>
+  
+  <!-- Segmento 3: PLAYSTATION 5 (Vermelho) -->
+  <path d="M 400 400 L 747.49 400 A 350 350 0 0 1 647.49 647.49 Z" fill="url(#redGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="580" y="520" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(90 580 520)">🎮 PLAYSTATION</text>
+  <text x="580" y="550" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(90 580 550)">5</text>
+  
+  <!-- Segmento 4: 50€ BÓNUS (Verde Néon) -->
+  <path d="M 400 400 L 647.49 647.49 A 350 350 0 0 1 400 747.49 Z" fill="url(#greenGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="480" y="640" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(135 480 640)">50€</text>
+  <text x="480" y="675" text-anchor="middle" fill="#fff" font-size="26" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(135 480 675)">BÓNUS</text>
+  
+  <!-- Segmento 5: 25€ GRÁTIS (Roxo Escuro) -->
+  <path d="M 400 400 L 400 747.49 A 350 350 0 0 1 152.51 647.49 Z" fill="url(#darkPurpleGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="400" y="640" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold" font-family="Arial, sans-serif">25€</text>
+  <text x="400" y="675" text-anchor="middle" fill="#fff" font-size="26" font-weight="bold" font-family="Arial, sans-serif">GRÁTIS</text>
+  
+  <!-- Segmento 6: 10 RODADAS (Laranja) -->
+  <path d="M 400 400 L 152.51 647.49 A 350 350 0 0 1 52.51 400 Z" fill="url(#orangeGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="220" y="540" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(-135 220 540)">10</text>
+  <text x="220" y="575" text-anchor="middle" fill="#fff" font-size="24" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(-135 220 575)">RODADAS</text>
+  
+  <!-- Segmento 7: TENTA NOVO (Azul Petróleo) -->
+  <path d="M 400 400 L 52.51 400 A 350 350 0 0 1 152.51 152.51 Z" fill="url(#tealGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="220" y="280" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(-90 220 280)">TENTA</text>
+  <text x="220" y="315" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(-90 220 315)">NOVO</text>
+  
+  <!-- Segmento 8: 5 RODADAS GRÁTIS (Magenta) -->
+  <path d="M 400 400 L 152.51 152.51 A 350 350 0 0 1 400 50 Z" fill="url(#magentaGrad)" stroke="#fff" stroke-width="3"/>
+  <text x="320" y="180" text-anchor="middle" fill="#fff" font-size="26" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(-45 320 180)">5 RODADAS</text>
+  <text x="320" y="210" text-anchor="middle" fill="#fff" font-size="24" font-weight="bold" font-family="Arial, sans-serif" transform="rotate(-45 320 210)">GRÁTIS</text>
+  
+  <!-- Centro da roleta -->
+  <circle cx="400" cy="400" r="80" fill="#1a0b2e" stroke="#FFD700" stroke-width="6"/>
+  <circle cx="400" cy="400" r="70" fill="#2d1b4e"/>
+  
+  <!-- Símbolo Joker no centro (♠ com gorro) -->
+  <text x="400" y="415" text-anchor="middle" fill="#FFD700" font-size="48" font-weight="bold">♠</text>
+  <circle cx="400" cy="350" r="15" fill="#DC2626"/>
+  <circle cx="400" cy="340" r="8" fill="#fff"/>
+  
+  <!-- Ponteiro no topo -->
+  <path d="M 400 20 L 420 70 L 380 70 Z" fill="#DC2626" stroke="#FFD700" stroke-width="3" filter="url(#glow)"/>
+  
+  <!-- Borda externa decorativa -->
+  <circle cx="400" cy="400" r="370" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.5"/>
+</svg>
